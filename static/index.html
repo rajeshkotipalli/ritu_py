@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RITU, loose leaf tea for six seasons</title>
+<meta name="description" content="RITU makes six loose leaf teas, one for each season of the Indian year. Order tins, build gift boxes and learn how to brew.">
+<meta name="theme-color" content="#1d2a22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2a22'/%3E%3Cpath d='M9 24V8h8a5 5 0 010 10h-8m7 0l7 6' fill='none' stroke='%23e8bd74' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-hdr="solid">
+<a class="skip" href="#main">Skip to content</a>
+
+<header id="bar" class="bar">
+  <a class="brand" href="#/" aria-label="RITU, home">RITU</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#/blends">Blends</a>
+    <a href="#/story">Our story</a>
+    <a href="#/quiz">Find your season</a>
+    <a href="#/gifts">Gift boxes</a>
+    <a href="#/brewing">Brewing</a>
+  </nav>
+  <div class="bar-tools">
+    <button class="tool" data-open="search" aria-label="Search">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4.2-4.2"/></svg>
+    </button>
+    <a class="tool" href="#/wishlist" aria-label="Wishlist">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0112 7.4a4.3 4.3 0 017.5 2.4C19.5 15.4 12 20 12 20z"/></svg>
+      <b class="badge" data-wish-n hidden>0</b>
+    </a>
+    <button class="tool" id="bag-btn" data-open="bag" aria-label="Open bag">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 016 0v2"/></svg>
+      <b class="badge" data-bag-n hidden>0</b>
+    </button>
+    <button class="tool menu-btn" data-menu aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand">RITU</p>
+      <p>Loose leaf tea for the six seasons of the Indian year.</p>
+    </div>
+    <nav aria-label="Shop">
+      <h2>Shop</h2>
+      <a href="#/blends">All blends</a><a href="#/gifts">Gift boxes</a><a href="#/wishlist">Wishlist</a><a href="#/orders">Your orders</a>
+    </nav>
+    <nav aria-label="Learn">
+      <h2>Learn</h2>
+      <a href="#/story">Our story</a><a href="#/quiz">Find your season</a><a href="#/brewing">Brewing guide</a>
+    </nav>
+    <nav aria-label="Support">
+      <h2>Support</h2>
+      <a href="#/help">Help</a><a href="#/contact">Contact</a><a href="#/privacy">Privacy</a>
+    </nav>
+    <form id="news" novalidate>
+      <h2>Season notes</h2>
+      <p>One short email when a new season begins.</p>
+      <label class="sr" for="news-email">Email address</label>
+      <div class="news-row"><input id="news-email" type="email" autocomplete="email" placeholder="you@example.com"><button class="btn btn-solid btn-sm">Subscribe</button></div>
+      <small data-news-msg role="status"></small>
+    </form>
+  </div>
+  <p class="wrap legal">Sample brand and sample products for demonstration. Prices in Indian rupees.</p>
+</footer>
+
+<dialog id="bag" class="drawer" aria-labelledby="bag-title">
+  <div class="drawer-head"><h2 id="bag-title">Your bag</h2><button class="tool" data-close aria-label="Close bag"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="bag-body"></div>
+</dialog>
+
+<dialog id="search" class="finder" aria-label="Search">
+  <div class="finder-head">
+    <label class="sr" for="q">Search blends and pages</label>
+    <input id="q" type="search" placeholder="Search by season, ingredient or flavour" autocomplete="off">
+    <button class="tool" data-close aria-label="Close search"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <ul id="results" aria-live="polite"></ul>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem;text-align:center">RITU needs JavaScript to run. Please turn it on and reload.</p></noscript>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/view-home.js"></script>
+<script src="js/view-shop.js"></script>
+<script src="js/view-learn.js"></script>
+<script src="js/view-account.js"></script>
+<script src="js/router.js"></script>
+</body>
+</html>
